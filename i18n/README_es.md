@@ -49,6 +49,8 @@ Los análisis se han renovado por completo. Cada uno te da dos resultados:
 
 Si añades un modelo que entienda vídeo (vale Gemini o Doubao), basta con pasarle al agente el endpoint y la clave. Con él acierta más al distinguir entre imagen real, IA y 3D, y reconstruye el prompt de cada plano. Sin él también funciona: si tu agente puede ver imágenes, revisa él mismo los planos dudosos.
 
+¿No sabes qué modelo elegir? [ReaVideo Bench](https://reavideobench.org) pone a GPT, Gemini y Claude a desglosar los mismos 17 vídeos y los puntúa por tipo de vídeo y por capacidad. Es una primera prueba piloto: las respuestas de referencia las escribió una IA y ninguna persona las ha revisado.
+
 > El informe sale en el idioma en que lo pidas (chino o inglés). Los informes de ejemplo de más abajo están en inglés.
 
 ## Qué tipo de vídeos analiza
@@ -249,6 +251,7 @@ No. rea-video sirve para aprender de un vídeo su estructura, su ritmo y sus té
 - [docs/cli.md](../docs/cli.md): uso de la CLI e integración con capsule-cinema
 - [rea_video/capabilities/](../rea_video/capabilities/README.md): tablas de capacidades de modelos de vídeo / imagen / audio, que se usan para elegir modelo en el plan de remake
 - [eval/RESULTS.md](../eval/RESULTS.md): resultados de la evaluación
+- [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): benchmark de lo bien que los modelos de IA desglosan vídeos; puedes usarlo con tus propios vídeos y modelos
 
 De momento, la documentación solo está en chino.
 

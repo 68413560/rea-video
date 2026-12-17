@@ -49,6 +49,8 @@ Ajan CLI'ı kurar, iş akışını öğrenir ve her şeyi baştan sona çalışt
 
 Ajana uç noktasını (endpoint) ve anahtarını vererek video anlayabilen bir model de bağlayabilirsin (Gemini ya da Doubao olur). Bu, gerçek çekim / yapay zekâ / 3D kararlarını daha isabetli yapar ve her çekim için tersine mühendislikle çıkarılmış bir istem (prompt) ekler. Model olmadan da iyi çalışır; ajanın görüntü görebiliyorsa emin olunamayan çekimleri kendisi kontrol eder.
 
+Hangi modeli seçeceğinden emin değil misin? [ReaVideo Bench](https://reavideobench.org), aynı 17 videoyu GPT, Gemini ve Claude'a çözümletip video türüne ve beceriye göre puanlıyor. Bu ilk pilot çalışma: referans yanıtları yapay zekâ yazdı, bir insan tarafından gözden geçirilmedi.
+
 > Raporlar hangi dilde sorduysan o dilde yazılır (Çince ya da İngilizce). Aşağıdaki örnek raporlar İngilizcedir.
 
 ## Neleri çözümleyebilir
@@ -250,6 +252,7 @@ Hayır. rea-video bir videonun yapısını, temposunu ve tekniklerini öğrenmek
 - [docs/videomd.md](../docs/videomd.md): ajanların ve sonraki araçların okuduğu standart çözümleme paketi VIDEO.md (açık format: [videomd/videomd](https://github.com/videomd/videomd))
 - [rea_video/capabilities/](../rea_video/capabilities/README.md): yeniden yapım planı için model seçmekte kullanılan video / görsel / ses modeli yetenek tabloları
 - [eval/RESULTS.md](../eval/RESULTS.md): değerlendirme sonuçları
+- [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): yapay zekâ modellerinin videoları ne kadar iyi çözümlediğini ölçen benchmark; kendi videoların ve modellerinle de çalıştırabilirsin
 
 Belgeler şimdilik Çince.
 

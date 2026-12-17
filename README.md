@@ -66,6 +66,8 @@ Breakdowns are fully upgraded. Each one gives you two outputs:
 
 You can also hook up a video-capable model (Gemini or Doubao both work) by giving the agent its endpoint and key. That makes the live/AI/3D calls more accurate and adds a reverse-engineered prompt for every shot. It works fine without one; if your agent can see images, it checks the uncertain shots itself.
 
+Not sure which model to pick? [ReaVideo Bench](https://reavideobench.org) has GPT, Gemini and Claude break down the same 17 videos and scores them by video type and by skill. It's a first pilot: the reference answers were written by AI and haven't been reviewed by a human.
+
 > Reports are written in whichever language you ask in (Chinese or English). The example reports below are in English.
 
 ## Updates
@@ -284,6 +286,7 @@ No. rea-video is for learning a video's structure, pacing and techniques, then r
 - [docs/en/videomd.md](docs/en/videomd.md): VIDEO.md, the standard breakdown package that agents and downstream tools read (open format: [videomd/videomd](https://github.com/videomd/videomd))
 - [rea_video/capabilities/](rea_video/capabilities/README.md): capability tables for video / image / audio models, used to pick models for the remake plan
 - [eval/RESULTS.md](eval/RESULTS.md): eval results
+- [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): a benchmark of how well AI models break down videos; you can run it on your own videos and models
 
 Run `rea-video prefs lang en` for English reports, CLI help and messages. The capability tables, eval results and agent skill are in Chinese.
 

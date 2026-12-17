@@ -49,6 +49,8 @@ Kết quả phân tích được nâng cấp toàn diện. Mỗi lần phân tí
 
 Bạn cũng có thể đấu nối thêm một model hiểu video (cả Gemini lẫn Doubao đều dùng được) bằng cách đưa endpoint và API key cho agent. Khi có model này, kết quả phân loại quay thật / AI / 3D sẽ chính xác hơn và mỗi shot đều được suy ngược ra prompt gốc. Không gắn thêm vẫn chạy tốt — nếu agent của bạn xem được ảnh, nó sẽ tự kiểm tra lại những shot chưa chắc chắn.
 
+Chưa biết chọn model nào? [ReaVideo Bench](https://reavideobench.org) cho GPT, Gemini và Claude cùng phân tích 17 video giống nhau rồi chấm điểm theo loại video và theo kỹ năng. Đây mới là đợt thử nghiệm đầu tiên: đáp án tham chiếu do AI viết và chưa được người kiểm tra lại.
+
 > Báo cáo được xuất theo ngôn ngữ bạn yêu cầu (tiếng Trung hoặc tiếng Anh). Các báo cáo ví dụ bên dưới là bản tiếng Anh.
 
 ## Phân tích được những gì
@@ -249,6 +251,7 @@ Không. rea-video sinh ra để bạn học hỏi cấu trúc, nhịp dựng và
 - [docs/cli.md](../docs/cli.md): cách dùng CLI và tích hợp capsule-cinema
 - [rea_video/capabilities/](../rea_video/capabilities/README.md): bảng năng lực các model video / ảnh / âm thanh dùng để chọn model cho kế hoạch remake
 - [eval/RESULTS.md](../eval/RESULTS.md): kết quả đánh giá
+- [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): benchmark đo khả năng phân tích video của các model AI; bạn có thể chạy với video và model của mình
 
 Hiện tại bộ tài liệu chi tiết mới có bản tiếng Trung.
 
