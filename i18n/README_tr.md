@@ -244,14 +244,9 @@ Hayır. rea-video bir videonun yapısını, temposunu ve tekniklerini öğrenmek
 
 ## Belgeler
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md): tespit ettiği her şey (10 görsel tür, kamera, ışık, renk, ses)
 - [docs/replicate.md](../docs/replicate.md): rapordan yeniden yapım nasıl yapılır
-- [docs/cases.md](../docs/cases.md): her örneğin ayrıntıları
-- [docs/decompose.md](../docs/decompose.md): tespit kuralları
+- [docs/what-it-detects.md](../docs/what-it-detects.md): tespit ettiği her şey (10 görsel tür, kamera, ışık, renk, ses)
 - [docs/cli.md](../docs/cli.md): CLI kullanımı ve capsule-cinema entegrasyonu
-- [docs/videomd.md](../docs/videomd.md): ajanların ve sonraki araçların okuduğu standart çözümleme paketi VIDEO.md (açık format: [videomd/videomd](https://github.com/videomd/videomd))
-- [rea_video/capabilities/](../rea_video/capabilities/README.md): yeniden yapım planı için model seçmekte kullanılan video / görsel / ses modeli yetenek tabloları
-- [eval/RESULTS.md](../eval/RESULTS.md): değerlendirme sonuçları
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): yapay zekâ modellerinin videoları ne kadar iyi çözümlediğini ölçen benchmark; kendi videoların ve modellerinle de çalıştırabilirsin
 
 Belgeler şimdilik Çince.

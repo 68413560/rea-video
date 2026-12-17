@@ -244,13 +244,9 @@ Nein. rea-video ist dafür gedacht, Aufbau, Tempo und Technik eines Videos zu ve
 
 ## Dokumentation
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md): alles, was erkannt wird (10 Bildtypen, Kamera, Licht, Grading, Audio)
 - [docs/replicate.md](../docs/replicate.md): nachbauen anhand des Berichts
-- [docs/cases.md](../docs/cases.md): die Fälle im Detail
-- [docs/decompose.md](../docs/decompose.md): Erkennungsregeln
+- [docs/what-it-detects.md](../docs/what-it-detects.md): alles, was erkannt wird (10 Bildtypen, Kamera, Licht, Grading, Audio)
 - [docs/cli.md](../docs/cli.md): CLI-Nutzung und capsule-cinema-Integration
-- [rea_video/capabilities/](../rea_video/capabilities/README.md): Fähigkeitstabellen für Video-, Bild- und Audiomodelle; danach werden die Modelle für den Remake-Plan ausgewählt
-- [eval/RESULTS.md](../eval/RESULTS.md): Evaluationsergebnisse
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): Benchmark, wie gut KI-Modelle Videos zerlegen; läuft auch mit eigenen Videos und Modellen
 
 Die Doku gibt es vorerst nur auf Chinesisch.

@@ -261,12 +261,9 @@ rea-video 每次拆解都会在输出目录里写一个（`out/ref/VIDEO.md`）�
 
 ## 文档
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md)：能拆出什么（10 类画面、拍法、打光、调色、声音）
 - [docs/replicate.md](../docs/replicate.md)：拿到报告后怎么复刻
-- [docs/cases.md](../docs/cases.md)：案例详情
-- [docs/decompose.md](../docs/decompose.md)：判断规则
+- [docs/what-it-detects.md](../docs/what-it-detects.md)：能拆出什么（10 类画面、拍法、打光、调色、声音）
 - [docs/cli.md](../docs/cli.md)：命令行用法、和 capsule-cinema 的对接
-- [rea_video/capabilities/](../rea_video/capabilities/README.md)：各家视频 / 图像 / 音频模型的能力表，复刻方案按它选模型
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench)：各家模型拆视频的评测，可以用自己的视频和模型跑
 
 ## 社区

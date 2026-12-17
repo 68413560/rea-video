@@ -244,13 +244,9 @@ rea-video는 출력 폴더마다 하나씩 만들고(`out/ref/VIDEO.md`), 에이
 
 ## 문서
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md): 탐지하는 항목 전체(10가지 화면 유형, 카메라, 조명, 색보정, 오디오)
 - [docs/replicate.md](../docs/replicate.md): 리포트 보고 리메이크하기
-- [docs/cases.md](../docs/cases.md): 사례 자세히 보기
-- [docs/decompose.md](../docs/decompose.md): 판정 규칙
+- [docs/what-it-detects.md](../docs/what-it-detects.md): 탐지하는 항목 전체(10가지 화면 유형, 카메라, 조명, 색보정, 오디오)
 - [docs/cli.md](../docs/cli.md): CLI 사용법, capsule-cinema 연동
-- [rea_video/capabilities/](../rea_video/capabilities/README.md): 영상 / 이미지 / 오디오 모델 능력표. 리메이크 계획에서 모델 고를 때 씀
-- [eval/RESULTS.md](../eval/RESULTS.md): 평가 결과
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): AI 모델의 영상 분석 능력을 재는 벤치마크. 내 영상과 모델로도 돌려 볼 수 있습니다
 
 문서는 아직 중국어로만 있습니다.

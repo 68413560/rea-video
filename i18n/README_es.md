@@ -244,13 +244,9 @@ No. rea-video sirve para aprender de un vídeo su estructura, su ritmo y sus té
 
 ## Documentación
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md): todo lo que detecta (10 tipos de imagen, cámara, iluminación, etalonaje, audio)
 - [docs/replicate.md](../docs/replicate.md): cómo rehacer el vídeo a partir del informe
-- [docs/cases.md](../docs/cases.md): detalles de los casos
-- [docs/decompose.md](../docs/decompose.md): reglas de detección
+- [docs/what-it-detects.md](../docs/what-it-detects.md): todo lo que detecta (10 tipos de imagen, cámara, iluminación, etalonaje, audio)
 - [docs/cli.md](../docs/cli.md): uso de la CLI e integración con capsule-cinema
-- [rea_video/capabilities/](../rea_video/capabilities/README.md): tablas de capacidades de modelos de vídeo / imagen / audio, que se usan para elegir modelo en el plan de remake
-- [eval/RESULTS.md](../eval/RESULTS.md): resultados de la evaluación
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): benchmark de lo bien que los modelos de IA desglosan vídeos; puedes usarlo con tus propios vídeos y modelos
 
 De momento, la documentación solo está en chino.

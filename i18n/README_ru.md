@@ -244,13 +244,9 @@ rea-video пишет его в каждую папку с результатам
 
 ## Документация
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md): всё, что он распознаёт (10 визуальных типов, камера, свет, цветокоррекция, звук)
 - [docs/replicate.md](../docs/replicate.md): как делать ремейк по отчёту
-- [docs/cases.md](../docs/cases.md): подробности по примерам
-- [docs/decompose.md](../docs/decompose.md): правила определения
+- [docs/what-it-detects.md](../docs/what-it-detects.md): всё, что он распознаёт (10 визуальных типов, камера, свет, цветокоррекция, звук)
 - [docs/cli.md](../docs/cli.md): CLI и интеграция с capsule-cinema
-- [rea_video/capabilities/](../rea_video/capabilities/README.md): таблицы возможностей моделей для видео, изображений и аудио — по ним подбираются модели для плана ремейка
-- [eval/RESULTS.md](../eval/RESULTS.md): результаты оценки
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): бенчмарк того, насколько хорошо ИИ-модели разбирают видео; можно запустить на своих видео и моделях
 
 Документация пока только на китайском.

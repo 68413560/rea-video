@@ -244,14 +244,9 @@ rea-video প্রতিটি আউটপুট ফোল্ডারে এ�
 
 ## ডকুমেন্টেশন
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md): যা যা শনাক্ত করে তার সবকিছু (১০ ধরনের ভিজ্যুয়াল, ক্যামেরা, লাইটিং, গ্রেড, অডিও)
 - [docs/replicate.md](../docs/replicate.md): রিপোর্ট থেকে কীভাবে রিমেক করবেন
-- [docs/cases.md](../docs/cases.md): প্রতিটি উদাহরণের বিস্তারিত
-- [docs/decompose.md](../docs/decompose.md): শনাক্ত করার নিয়ম
+- [docs/what-it-detects.md](../docs/what-it-detects.md): যা যা শনাক্ত করে তার সবকিছু (১০ ধরনের ভিজ্যুয়াল, ক্যামেরা, লাইটিং, গ্রেড, অডিও)
 - [docs/cli.md](../docs/cli.md): CLI ব্যবহার আর capsule-cinema ইন্টিগ্রেশন
-- [docs/videomd.md](../docs/videomd.md): VIDEO.md, বিশ্লেষণের স্ট্যান্ডার্ড প্যাকেজ, যা এজেন্ট আর পরের ধাপের টুলগুলো পড়ে (ওপেন ফরম্যাট: [videomd/videomd](https://github.com/videomd/videomd))
-- [rea_video/capabilities/](../rea_video/capabilities/README.md): ভিডিও / ছবি / অডিও মডেলের সক্ষমতার টেবিল, রিমেক প্ল্যানে মডেল বাছাইয়ে ব্যবহার হয়
-- [eval/RESULTS.md](../eval/RESULTS.md): মূল্যায়নের ফলাফল
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): AI মডেল কতটা ভালোভাবে ভিডিও বিশ্লেষণ করে তার বেঞ্চমার্ক; নিজের ভিডিও ও মডেল দিয়েও চালাতে পারবেন
 
 ডকুমেন্টেশন আপাতত চীনা ভাষায়।

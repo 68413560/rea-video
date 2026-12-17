@@ -244,13 +244,9 @@ Não. O rea-video serve para aprender a estrutura, o ritmo e as técnicas de um 
 
 ## Documentação
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md): tudo o que ele detecta (10 tipos visuais, câmera, iluminação, cor, áudio)
 - [docs/replicate.md](../docs/replicate.md): como refazer a partir do relatório
-- [docs/cases.md](../docs/cases.md): detalhes de cada caso
-- [docs/decompose.md](../docs/decompose.md): regras de detecção
+- [docs/what-it-detects.md](../docs/what-it-detects.md): tudo o que ele detecta (10 tipos visuais, câmera, iluminação, cor, áudio)
 - [docs/cli.md](../docs/cli.md): como usar a CLI e a integração com o capsule-cinema
-- [rea_video/capabilities/](../rea_video/capabilities/README.md): tabelas de capacidades dos modelos de vídeo / imagem / áudio, usadas para escolher os modelos no plano de remake
-- [eval/RESULTS.md](../eval/RESULTS.md): resultados da avaliação
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): benchmark de quão bem os modelos de IA decompõem vídeos; dá para rodar com seus próprios vídeos e modelos
 
 Por enquanto, a documentação está só em chinês.

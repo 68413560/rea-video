@@ -244,13 +244,9 @@ Không. rea-video sinh ra để bạn học hỏi cấu trúc, nhịp dựng và
 
 ## Tài liệu
 
-- [docs/what-it-detects.md](../docs/what-it-detects.md): mọi thứ công cụ phát hiện được (10 loại hình ảnh, góc máy, ánh sáng, chỉnh màu, âm thanh)
 - [docs/replicate.md](../docs/replicate.md): hướng dẫn remake từ báo cáo
-- [docs/cases.md](../docs/cases.md): chi tiết từng ví dụ mẫu
-- [docs/decompose.md](../docs/decompose.md): bộ quy tắc phân tích
+- [docs/what-it-detects.md](../docs/what-it-detects.md): mọi thứ công cụ phát hiện được (10 loại hình ảnh, góc máy, ánh sáng, chỉnh màu, âm thanh)
 - [docs/cli.md](../docs/cli.md): cách dùng CLI và tích hợp capsule-cinema
-- [rea_video/capabilities/](../rea_video/capabilities/README.md): bảng năng lực các model video / ảnh / âm thanh dùng để chọn model cho kế hoạch remake
-- [eval/RESULTS.md](../eval/RESULTS.md): kết quả đánh giá
 - [rea-video-bench](https://github.com/ReaVideoLab/rea-video-bench): benchmark đo khả năng phân tích video của các model AI; bạn có thể chạy với video và model của mình
 
 Hiện tại bộ tài liệu chi tiết mới có bản tiếng Trung.
