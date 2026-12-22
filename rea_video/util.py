@@ -55,7 +55,7 @@ def dumps_rows(data: dict) -> str:
 
 
 def read_json(path: Path) -> Any:
-    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    data = json.loads(Path(path).read_text(encoding="utf-8-sig"))  # Windows editors may save answers with a BOM
     return _local_breakdown(data, Path(path).parent) if Path(path).name == BREAKDOWN else data
 
 
